@@ -3,10 +3,6 @@ Operational analysis of Emergency Dept data using Advanced Excel
 # 🏥 Emergency Department Operations Dashboard
 ### *Healthcare Analytics | Process Improvement | Advanced Excel*
 
-## 📄 View The Dashboard
-
-[https://github.com/rupeshpawar2203/Data-Analytics-Portfolio-Excel/blob/main/Rupesh_Pawar_Excel_Project_ER_Dashboard.pdf](url)
-
 ## 🚀 Project Overview
 **Business Problem:** The Emergency Department faced challenges in tracking patient wait times and identifying operational bottlenecks.
 **Solution:** A dynamic Excel dashboard visualizing KPI metrics for **513 patients** to monitor efficiency and satisfaction.
